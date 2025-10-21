@@ -45,7 +45,7 @@ function App() {
         <Layout>
           <Routes>
             {/* Public Routes */}
-            <Route path="/" element={<IEEEDayPage />} />
+            <Route path="/" element={<HomePage />} />
             <Route path="/events" element={<EventsPage />} />
             <Route path="/achievements" element={<AchievementsPage />} />
             <Route path="/execom" element={<ExeComPage />} />
