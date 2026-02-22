@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/IEEE_SBC/static/css/main.5729fcba.css",
+    "main.js": "/IEEE_SBC/static/js/main.08f23808.js",
+    "index.html": "/IEEE_SBC/index.html",
+    "main.5729fcba.css.map": "/IEEE_SBC/static/css/main.5729fcba.css.map",
+    "main.08f23808.js.map": "/IEEE_SBC/static/js/main.08f23808.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5729fcba.css",
+    "static/js/main.08f23808.js"
+  ]
+}
